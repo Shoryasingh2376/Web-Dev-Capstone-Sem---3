@@ -79,9 +79,10 @@ async function download(urls) {
     return null;
 }
 async function main() {
-    // Deliberately restrict this migration to the local Cartiva database.
-    if (!/^mongodb:\/\/(127\.0\.0\.1|localhost):27017\/cartiva_store(?:\?|$)/i.test(process.env.MONGO_URI || '')) {
-        throw new Error('Use your local Cartiva MONGO_URI: mongodb://127.0.0.1:27017/cartiva_store');
+    if (process.env.RENDER && process.env.CARTIVA_IMPORT_PHOTOS === '1') {
+        if (!process.env.MONGO_URI?.startsWith('mongodb+srv://')) throw new Error('Cloud Atlas URI required.');
+    } else if (!/^mongodb:\/\/(127\.0\.0\.1|localhost):27017\/cartiva_store(?:\?|$)/i.test(process.env.MONGO_URI || '')) {
+        throw new Error('Local Cartiva URI required.');
     }
     await connectDB();
     await mkdir(photoDir, { recursive: true });
@@ -114,7 +115,7 @@ async function main() {
             if (!repair && imported.length + newCount >= TARGET) continue;
             if (!repair) newCount++;
             names.add(key(p.name)); hashes.add(photo.hash);
-            chosen.push({ ...p, images: [photo.path], catalogBatch: BATCH, catalogImageHash: photo.hash });
+            chosen.push({ ...p, images: [process.env.RENDER ? p.urls[0] : photo.path], catalogBatch: BATCH, catalogImageHash: photo.hash });
         }
         console.log(`Downloaded ${chosen.length} distinct product photos this run.`);
     }
@@ -132,6 +133,7 @@ async function main() {
     let total = 0;
     for (const p of active) {
         const file = p.images[0]?.split('/').pop();
+        if (process.env.RENDER && p.images[0]?.startsWith('https://')) { total++; continue; }
         if (!file || !/^[a-f0-9]{64}\.(jpg|png|webp|avif)$/.test(file)) continue;
         try { await readFile(new URL(file, photoDir)); total++; } catch { /* Missing local photo; do not count it as available. */ }
     }
