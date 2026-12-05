@@ -1,0 +1,3502 @@
+[
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Amber",
+    "description": "Echo Mini Speaker in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1509,
+    "stock": 30,
+    "images": [
+      "/products/speaker-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Amber",
+    "description": "Orbit Digital Watch in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1909,
+    "stock": 30,
+    "images": [
+      "/products/watch-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Amber",
+    "description": "Pulse Wireless Headphones in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2409,
+    "stock": 30,
+    "images": [
+      "/products/headphones-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Amber",
+    "description": "Snap Portable Camera in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3709,
+    "stock": 30,
+    "images": [
+      "/products/camera-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Amber",
+    "description": "Typecraft Keyboard in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2609,
+    "stock": 30,
+    "images": [
+      "/products/keyboard-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Coral",
+    "description": "Echo Mini Speaker in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1439,
+    "stock": 24,
+    "images": [
+      "/products/speaker-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Coral",
+    "description": "Orbit Digital Watch in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1839,
+    "stock": 24,
+    "images": [
+      "/products/watch-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Coral",
+    "description": "Pulse Wireless Headphones in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2339,
+    "stock": 24,
+    "images": [
+      "/products/headphones-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Coral",
+    "description": "Snap Portable Camera in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3639,
+    "stock": 24,
+    "images": [
+      "/products/camera-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Coral",
+    "description": "Typecraft Keyboard in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2539,
+    "stock": 24,
+    "images": [
+      "/products/keyboard-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Ivory",
+    "description": "Echo Mini Speaker in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1474,
+    "stock": 27,
+    "images": [
+      "/products/speaker-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Ivory",
+    "description": "Orbit Digital Watch in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1874,
+    "stock": 27,
+    "images": [
+      "/products/watch-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Ivory",
+    "description": "Pulse Wireless Headphones in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2374,
+    "stock": 27,
+    "images": [
+      "/products/headphones-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Ivory",
+    "description": "Snap Portable Camera in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3674,
+    "stock": 27,
+    "images": [
+      "/products/camera-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Ivory",
+    "description": "Typecraft Keyboard in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2574,
+    "stock": 27,
+    "images": [
+      "/products/keyboard-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Lavender",
+    "description": "Echo Mini Speaker in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1369,
+    "stock": 18,
+    "images": [
+      "/products/speaker-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Lavender",
+    "description": "Orbit Digital Watch in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1769,
+    "stock": 18,
+    "images": [
+      "/products/watch-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Lavender",
+    "description": "Pulse Wireless Headphones in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2269,
+    "stock": 18,
+    "images": [
+      "/products/headphones-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Lavender",
+    "description": "Snap Portable Camera in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3569,
+    "stock": 18,
+    "images": [
+      "/products/camera-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Lavender",
+    "description": "Typecraft Keyboard in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2469,
+    "stock": 18,
+    "images": [
+      "/products/keyboard-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Olive",
+    "description": "Echo Mini Speaker in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1544,
+    "stock": 33,
+    "images": [
+      "/products/speaker-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Olive",
+    "description": "Orbit Digital Watch in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1944,
+    "stock": 33,
+    "images": [
+      "/products/watch-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Olive",
+    "description": "Pulse Wireless Headphones in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2444,
+    "stock": 33,
+    "images": [
+      "/products/headphones-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Olive",
+    "description": "Snap Portable Camera in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3744,
+    "stock": 33,
+    "images": [
+      "/products/camera-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Olive",
+    "description": "Typecraft Keyboard in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2644,
+    "stock": 33,
+    "images": [
+      "/products/keyboard-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Plum",
+    "description": "Echo Mini Speaker in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1579,
+    "stock": 36,
+    "images": [
+      "/products/speaker-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Plum",
+    "description": "Orbit Digital Watch in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1979,
+    "stock": 36,
+    "images": [
+      "/products/watch-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Plum",
+    "description": "Pulse Wireless Headphones in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2479,
+    "stock": 36,
+    "images": [
+      "/products/headphones-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Plum",
+    "description": "Snap Portable Camera in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3779,
+    "stock": 36,
+    "images": [
+      "/products/camera-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Plum",
+    "description": "Typecraft Keyboard in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2679,
+    "stock": 36,
+    "images": [
+      "/products/keyboard-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Rose",
+    "description": "Echo Mini Speaker in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1614,
+    "stock": 39,
+    "images": [
+      "/products/speaker-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Rose",
+    "description": "Orbit Digital Watch in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2014,
+    "stock": 39,
+    "images": [
+      "/products/watch-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Rose",
+    "description": "Pulse Wireless Headphones in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2514,
+    "stock": 39,
+    "images": [
+      "/products/headphones-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Rose",
+    "description": "Snap Portable Camera in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3814,
+    "stock": 39,
+    "images": [
+      "/products/camera-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Rose",
+    "description": "Typecraft Keyboard in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2714,
+    "stock": 39,
+    "images": [
+      "/products/keyboard-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Sand",
+    "description": "Echo Mini Speaker in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1334,
+    "stock": 15,
+    "images": [
+      "/products/speaker-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Sand",
+    "description": "Orbit Digital Watch in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1734,
+    "stock": 15,
+    "images": [
+      "/products/watch-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Sand",
+    "description": "Pulse Wireless Headphones in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2234,
+    "stock": 15,
+    "images": [
+      "/products/headphones-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Sand",
+    "description": "Snap Portable Camera in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3534,
+    "stock": 15,
+    "images": [
+      "/products/camera-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Sand",
+    "description": "Typecraft Keyboard in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2434,
+    "stock": 15,
+    "images": [
+      "/products/keyboard-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Slate",
+    "description": "Echo Mini Speaker in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1404,
+    "stock": 21,
+    "images": [
+      "/products/speaker-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Slate",
+    "description": "Orbit Digital Watch in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1804,
+    "stock": 21,
+    "images": [
+      "/products/watch-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Slate",
+    "description": "Pulse Wireless Headphones in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2304,
+    "stock": 21,
+    "images": [
+      "/products/headphones-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Slate",
+    "description": "Snap Portable Camera in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3604,
+    "stock": 21,
+    "images": [
+      "/products/camera-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Slate",
+    "description": "Typecraft Keyboard in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2504,
+    "stock": 21,
+    "images": [
+      "/products/keyboard-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Echo Mini Speaker - Terracotta",
+    "description": "Echo Mini Speaker in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1299,
+    "stock": 12,
+    "images": [
+      "/products/speaker-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Orbit Digital Watch - Terracotta",
+    "description": "Orbit Digital Watch in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1699,
+    "stock": 12,
+    "images": [
+      "/products/watch-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Pulse Wireless Headphones - Terracotta",
+    "description": "Pulse Wireless Headphones in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2199,
+    "stock": 12,
+    "images": [
+      "/products/headphones-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Snap Portable Camera - Terracotta",
+    "description": "Snap Portable Camera in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3499,
+    "stock": 12,
+    "images": [
+      "/products/camera-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Electronics",
+    "name": "Typecraft Keyboard - Terracotta",
+    "description": "Typecraft Keyboard in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2399,
+    "stock": 12,
+    "images": [
+      "/products/keyboard-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Amber",
+    "description": "City Sling Bag in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1409,
+    "stock": 30,
+    "images": [
+      "/products/tote-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Amber",
+    "description": "Daybreak Cotton Tee in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 909,
+    "stock": 30,
+    "images": [
+      "/products/shirt-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Amber",
+    "description": "Glide Sunglasses in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1109,
+    "stock": 30,
+    "images": [
+      "/products/glasses-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Amber",
+    "description": "Metro Everyday Sneakers in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2009,
+    "stock": 30,
+    "images": [
+      "/products/sneakers-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Amber",
+    "description": "Sunline Baseball Cap in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 709,
+    "stock": 30,
+    "images": [
+      "/products/cap-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Coral",
+    "description": "City Sling Bag in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1339,
+    "stock": 24,
+    "images": [
+      "/products/tote-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Coral",
+    "description": "Daybreak Cotton Tee in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 839,
+    "stock": 24,
+    "images": [
+      "/products/shirt-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Coral",
+    "description": "Glide Sunglasses in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1039,
+    "stock": 24,
+    "images": [
+      "/products/glasses-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Coral",
+    "description": "Metro Everyday Sneakers in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1939,
+    "stock": 24,
+    "images": [
+      "/products/sneakers-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Coral",
+    "description": "Sunline Baseball Cap in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 639,
+    "stock": 24,
+    "images": [
+      "/products/cap-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Ivory",
+    "description": "City Sling Bag in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1374,
+    "stock": 27,
+    "images": [
+      "/products/tote-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Ivory",
+    "description": "Daybreak Cotton Tee in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 874,
+    "stock": 27,
+    "images": [
+      "/products/shirt-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Ivory",
+    "description": "Glide Sunglasses in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1074,
+    "stock": 27,
+    "images": [
+      "/products/glasses-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Ivory",
+    "description": "Metro Everyday Sneakers in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1974,
+    "stock": 27,
+    "images": [
+      "/products/sneakers-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Ivory",
+    "description": "Sunline Baseball Cap in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 674,
+    "stock": 27,
+    "images": [
+      "/products/cap-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Lavender",
+    "description": "City Sling Bag in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1269,
+    "stock": 18,
+    "images": [
+      "/products/tote-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Lavender",
+    "description": "Daybreak Cotton Tee in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 769,
+    "stock": 18,
+    "images": [
+      "/products/shirt-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Lavender",
+    "description": "Glide Sunglasses in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 969,
+    "stock": 18,
+    "images": [
+      "/products/glasses-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Lavender",
+    "description": "Metro Everyday Sneakers in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1869,
+    "stock": 18,
+    "images": [
+      "/products/sneakers-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Lavender",
+    "description": "Sunline Baseball Cap in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 569,
+    "stock": 18,
+    "images": [
+      "/products/cap-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Olive",
+    "description": "City Sling Bag in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1444,
+    "stock": 33,
+    "images": [
+      "/products/tote-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Olive",
+    "description": "Daybreak Cotton Tee in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 944,
+    "stock": 33,
+    "images": [
+      "/products/shirt-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Olive",
+    "description": "Glide Sunglasses in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1144,
+    "stock": 33,
+    "images": [
+      "/products/glasses-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Olive",
+    "description": "Metro Everyday Sneakers in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2044,
+    "stock": 33,
+    "images": [
+      "/products/sneakers-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Olive",
+    "description": "Sunline Baseball Cap in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 744,
+    "stock": 33,
+    "images": [
+      "/products/cap-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Plum",
+    "description": "City Sling Bag in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1479,
+    "stock": 36,
+    "images": [
+      "/products/tote-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Plum",
+    "description": "Daybreak Cotton Tee in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 979,
+    "stock": 36,
+    "images": [
+      "/products/shirt-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Plum",
+    "description": "Glide Sunglasses in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1179,
+    "stock": 36,
+    "images": [
+      "/products/glasses-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Plum",
+    "description": "Metro Everyday Sneakers in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2079,
+    "stock": 36,
+    "images": [
+      "/products/sneakers-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Plum",
+    "description": "Sunline Baseball Cap in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 779,
+    "stock": 36,
+    "images": [
+      "/products/cap-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Rose",
+    "description": "City Sling Bag in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1514,
+    "stock": 39,
+    "images": [
+      "/products/tote-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Rose",
+    "description": "Daybreak Cotton Tee in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1014,
+    "stock": 39,
+    "images": [
+      "/products/shirt-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Rose",
+    "description": "Glide Sunglasses in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1214,
+    "stock": 39,
+    "images": [
+      "/products/glasses-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Rose",
+    "description": "Metro Everyday Sneakers in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2114,
+    "stock": 39,
+    "images": [
+      "/products/sneakers-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Rose",
+    "description": "Sunline Baseball Cap in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 814,
+    "stock": 39,
+    "images": [
+      "/products/cap-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Sand",
+    "description": "City Sling Bag in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1234,
+    "stock": 15,
+    "images": [
+      "/products/tote-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Sand",
+    "description": "Daybreak Cotton Tee in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 734,
+    "stock": 15,
+    "images": [
+      "/products/shirt-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Sand",
+    "description": "Glide Sunglasses in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 934,
+    "stock": 15,
+    "images": [
+      "/products/glasses-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Sand",
+    "description": "Metro Everyday Sneakers in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1834,
+    "stock": 15,
+    "images": [
+      "/products/sneakers-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Sand",
+    "description": "Sunline Baseball Cap in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 534,
+    "stock": 15,
+    "images": [
+      "/products/cap-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Slate",
+    "description": "City Sling Bag in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1304,
+    "stock": 21,
+    "images": [
+      "/products/tote-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Slate",
+    "description": "Daybreak Cotton Tee in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 804,
+    "stock": 21,
+    "images": [
+      "/products/shirt-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Slate",
+    "description": "Glide Sunglasses in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1004,
+    "stock": 21,
+    "images": [
+      "/products/glasses-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Slate",
+    "description": "Metro Everyday Sneakers in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1904,
+    "stock": 21,
+    "images": [
+      "/products/sneakers-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Slate",
+    "description": "Sunline Baseball Cap in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 604,
+    "stock": 21,
+    "images": [
+      "/products/cap-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "City Sling Bag - Terracotta",
+    "description": "City Sling Bag in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1199,
+    "stock": 12,
+    "images": [
+      "/products/tote-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Daybreak Cotton Tee - Terracotta",
+    "description": "Daybreak Cotton Tee in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 699,
+    "stock": 12,
+    "images": [
+      "/products/shirt-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Glide Sunglasses - Terracotta",
+    "description": "Glide Sunglasses in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 899,
+    "stock": 12,
+    "images": [
+      "/products/glasses-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Metro Everyday Sneakers - Terracotta",
+    "description": "Metro Everyday Sneakers in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1799,
+    "stock": 12,
+    "images": [
+      "/products/sneakers-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fashion",
+    "name": "Sunline Baseball Cap - Terracotta",
+    "description": "Sunline Baseball Cap in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 499,
+    "stock": 12,
+    "images": [
+      "/products/cap-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Amber",
+    "description": "Core Training Dumbbell in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1409,
+    "stock": 30,
+    "images": [
+      "/products/dumbbell-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Amber",
+    "description": "Flex Resistance Band in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 609,
+    "stock": 30,
+    "images": [
+      "/products/band-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Amber",
+    "description": "Hydro Sports Shaker in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 709,
+    "stock": 30,
+    "images": [
+      "/products/shaker-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Amber",
+    "description": "Sprint Skipping Rope in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 659,
+    "stock": 30,
+    "images": [
+      "/products/rope-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Amber",
+    "description": "Stride Yoga Mat in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1209,
+    "stock": 30,
+    "images": [
+      "/products/mat-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Coral",
+    "description": "Core Training Dumbbell in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1339,
+    "stock": 24,
+    "images": [
+      "/products/dumbbell-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Coral",
+    "description": "Flex Resistance Band in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 539,
+    "stock": 24,
+    "images": [
+      "/products/band-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Coral",
+    "description": "Hydro Sports Shaker in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 639,
+    "stock": 24,
+    "images": [
+      "/products/shaker-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Coral",
+    "description": "Sprint Skipping Rope in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 589,
+    "stock": 24,
+    "images": [
+      "/products/rope-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Coral",
+    "description": "Stride Yoga Mat in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1139,
+    "stock": 24,
+    "images": [
+      "/products/mat-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Ivory",
+    "description": "Core Training Dumbbell in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1374,
+    "stock": 27,
+    "images": [
+      "/products/dumbbell-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Ivory",
+    "description": "Flex Resistance Band in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 574,
+    "stock": 27,
+    "images": [
+      "/products/band-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Ivory",
+    "description": "Hydro Sports Shaker in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 674,
+    "stock": 27,
+    "images": [
+      "/products/shaker-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Ivory",
+    "description": "Sprint Skipping Rope in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 624,
+    "stock": 27,
+    "images": [
+      "/products/rope-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Ivory",
+    "description": "Stride Yoga Mat in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1174,
+    "stock": 27,
+    "images": [
+      "/products/mat-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Lavender",
+    "description": "Core Training Dumbbell in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1269,
+    "stock": 18,
+    "images": [
+      "/products/dumbbell-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Lavender",
+    "description": "Flex Resistance Band in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 469,
+    "stock": 18,
+    "images": [
+      "/products/band-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Lavender",
+    "description": "Hydro Sports Shaker in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 569,
+    "stock": 18,
+    "images": [
+      "/products/shaker-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Lavender",
+    "description": "Sprint Skipping Rope in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 519,
+    "stock": 18,
+    "images": [
+      "/products/rope-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Lavender",
+    "description": "Stride Yoga Mat in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1069,
+    "stock": 18,
+    "images": [
+      "/products/mat-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Olive",
+    "description": "Core Training Dumbbell in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1444,
+    "stock": 33,
+    "images": [
+      "/products/dumbbell-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Olive",
+    "description": "Flex Resistance Band in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 644,
+    "stock": 33,
+    "images": [
+      "/products/band-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Olive",
+    "description": "Hydro Sports Shaker in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 744,
+    "stock": 33,
+    "images": [
+      "/products/shaker-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Olive",
+    "description": "Sprint Skipping Rope in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 694,
+    "stock": 33,
+    "images": [
+      "/products/rope-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Olive",
+    "description": "Stride Yoga Mat in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1244,
+    "stock": 33,
+    "images": [
+      "/products/mat-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Plum",
+    "description": "Core Training Dumbbell in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1479,
+    "stock": 36,
+    "images": [
+      "/products/dumbbell-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Plum",
+    "description": "Flex Resistance Band in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 679,
+    "stock": 36,
+    "images": [
+      "/products/band-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Plum",
+    "description": "Hydro Sports Shaker in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 779,
+    "stock": 36,
+    "images": [
+      "/products/shaker-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Plum",
+    "description": "Sprint Skipping Rope in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 729,
+    "stock": 36,
+    "images": [
+      "/products/rope-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Plum",
+    "description": "Stride Yoga Mat in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1279,
+    "stock": 36,
+    "images": [
+      "/products/mat-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Rose",
+    "description": "Core Training Dumbbell in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1514,
+    "stock": 39,
+    "images": [
+      "/products/dumbbell-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Rose",
+    "description": "Flex Resistance Band in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 714,
+    "stock": 39,
+    "images": [
+      "/products/band-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Rose",
+    "description": "Hydro Sports Shaker in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 814,
+    "stock": 39,
+    "images": [
+      "/products/shaker-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Rose",
+    "description": "Sprint Skipping Rope in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 764,
+    "stock": 39,
+    "images": [
+      "/products/rope-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Rose",
+    "description": "Stride Yoga Mat in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1314,
+    "stock": 39,
+    "images": [
+      "/products/mat-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Sand",
+    "description": "Core Training Dumbbell in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1234,
+    "stock": 15,
+    "images": [
+      "/products/dumbbell-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Sand",
+    "description": "Flex Resistance Band in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 434,
+    "stock": 15,
+    "images": [
+      "/products/band-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Sand",
+    "description": "Hydro Sports Shaker in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 534,
+    "stock": 15,
+    "images": [
+      "/products/shaker-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Sand",
+    "description": "Sprint Skipping Rope in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 484,
+    "stock": 15,
+    "images": [
+      "/products/rope-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Sand",
+    "description": "Stride Yoga Mat in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1034,
+    "stock": 15,
+    "images": [
+      "/products/mat-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Slate",
+    "description": "Core Training Dumbbell in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1304,
+    "stock": 21,
+    "images": [
+      "/products/dumbbell-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Slate",
+    "description": "Flex Resistance Band in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 504,
+    "stock": 21,
+    "images": [
+      "/products/band-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Slate",
+    "description": "Hydro Sports Shaker in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 604,
+    "stock": 21,
+    "images": [
+      "/products/shaker-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Slate",
+    "description": "Sprint Skipping Rope in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 554,
+    "stock": 21,
+    "images": [
+      "/products/rope-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Slate",
+    "description": "Stride Yoga Mat in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1104,
+    "stock": 21,
+    "images": [
+      "/products/mat-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Core Training Dumbbell - Terracotta",
+    "description": "Core Training Dumbbell in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1199,
+    "stock": 12,
+    "images": [
+      "/products/dumbbell-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Flex Resistance Band - Terracotta",
+    "description": "Flex Resistance Band in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 399,
+    "stock": 12,
+    "images": [
+      "/products/band-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Hydro Sports Shaker - Terracotta",
+    "description": "Hydro Sports Shaker in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 499,
+    "stock": 12,
+    "images": [
+      "/products/shaker-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Sprint Skipping Rope - Terracotta",
+    "description": "Sprint Skipping Rope in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 449,
+    "stock": 12,
+    "images": [
+      "/products/rope-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Fitness",
+    "name": "Stride Yoga Mat - Terracotta",
+    "description": "Stride Yoga Mat in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 999,
+    "stock": 12,
+    "images": [
+      "/products/mat-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Amber",
+    "description": "Bloom Planter in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 809,
+    "stock": 30,
+    "images": [
+      "/products/plant-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Amber",
+    "description": "Cloud Lounge Cushion in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 859,
+    "stock": 30,
+    "images": [
+      "/products/cushion-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Amber",
+    "description": "Glow Desk Lamp in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1709,
+    "stock": 30,
+    "images": [
+      "/products/lamp-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Amber",
+    "description": "Loom Table Clock in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1109,
+    "stock": 30,
+    "images": [
+      "/products/clock-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Amber",
+    "description": "Morning Ceramic Mug in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 609,
+    "stock": 30,
+    "images": [
+      "/products/mug-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Coral",
+    "description": "Bloom Planter in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 739,
+    "stock": 24,
+    "images": [
+      "/products/plant-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Coral",
+    "description": "Cloud Lounge Cushion in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 789,
+    "stock": 24,
+    "images": [
+      "/products/cushion-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Coral",
+    "description": "Glow Desk Lamp in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1639,
+    "stock": 24,
+    "images": [
+      "/products/lamp-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Coral",
+    "description": "Loom Table Clock in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1039,
+    "stock": 24,
+    "images": [
+      "/products/clock-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Coral",
+    "description": "Morning Ceramic Mug in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 539,
+    "stock": 24,
+    "images": [
+      "/products/mug-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Ivory",
+    "description": "Bloom Planter in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 774,
+    "stock": 27,
+    "images": [
+      "/products/plant-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Ivory",
+    "description": "Cloud Lounge Cushion in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 824,
+    "stock": 27,
+    "images": [
+      "/products/cushion-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Ivory",
+    "description": "Glow Desk Lamp in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1674,
+    "stock": 27,
+    "images": [
+      "/products/lamp-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Ivory",
+    "description": "Loom Table Clock in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1074,
+    "stock": 27,
+    "images": [
+      "/products/clock-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Ivory",
+    "description": "Morning Ceramic Mug in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 574,
+    "stock": 27,
+    "images": [
+      "/products/mug-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Lavender",
+    "description": "Bloom Planter in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 669,
+    "stock": 18,
+    "images": [
+      "/products/plant-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Lavender",
+    "description": "Cloud Lounge Cushion in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 719,
+    "stock": 18,
+    "images": [
+      "/products/cushion-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Lavender",
+    "description": "Glow Desk Lamp in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1569,
+    "stock": 18,
+    "images": [
+      "/products/lamp-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Lavender",
+    "description": "Loom Table Clock in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 969,
+    "stock": 18,
+    "images": [
+      "/products/clock-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Lavender",
+    "description": "Morning Ceramic Mug in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 469,
+    "stock": 18,
+    "images": [
+      "/products/mug-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Olive",
+    "description": "Bloom Planter in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 844,
+    "stock": 33,
+    "images": [
+      "/products/plant-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Olive",
+    "description": "Cloud Lounge Cushion in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 894,
+    "stock": 33,
+    "images": [
+      "/products/cushion-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Olive",
+    "description": "Glow Desk Lamp in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1744,
+    "stock": 33,
+    "images": [
+      "/products/lamp-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Olive",
+    "description": "Loom Table Clock in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1144,
+    "stock": 33,
+    "images": [
+      "/products/clock-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Olive",
+    "description": "Morning Ceramic Mug in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 644,
+    "stock": 33,
+    "images": [
+      "/products/mug-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Plum",
+    "description": "Bloom Planter in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 879,
+    "stock": 36,
+    "images": [
+      "/products/plant-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Plum",
+    "description": "Cloud Lounge Cushion in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 929,
+    "stock": 36,
+    "images": [
+      "/products/cushion-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Plum",
+    "description": "Glow Desk Lamp in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1779,
+    "stock": 36,
+    "images": [
+      "/products/lamp-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Plum",
+    "description": "Loom Table Clock in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1179,
+    "stock": 36,
+    "images": [
+      "/products/clock-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Plum",
+    "description": "Morning Ceramic Mug in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 679,
+    "stock": 36,
+    "images": [
+      "/products/mug-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Rose",
+    "description": "Bloom Planter in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 914,
+    "stock": 39,
+    "images": [
+      "/products/plant-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Rose",
+    "description": "Cloud Lounge Cushion in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 964,
+    "stock": 39,
+    "images": [
+      "/products/cushion-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Rose",
+    "description": "Glow Desk Lamp in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1814,
+    "stock": 39,
+    "images": [
+      "/products/lamp-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Rose",
+    "description": "Loom Table Clock in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1214,
+    "stock": 39,
+    "images": [
+      "/products/clock-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Rose",
+    "description": "Morning Ceramic Mug in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 714,
+    "stock": 39,
+    "images": [
+      "/products/mug-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Sand",
+    "description": "Bloom Planter in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 634,
+    "stock": 15,
+    "images": [
+      "/products/plant-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Sand",
+    "description": "Cloud Lounge Cushion in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 684,
+    "stock": 15,
+    "images": [
+      "/products/cushion-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Sand",
+    "description": "Glow Desk Lamp in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1534,
+    "stock": 15,
+    "images": [
+      "/products/lamp-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Sand",
+    "description": "Loom Table Clock in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 934,
+    "stock": 15,
+    "images": [
+      "/products/clock-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Sand",
+    "description": "Morning Ceramic Mug in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 434,
+    "stock": 15,
+    "images": [
+      "/products/mug-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Slate",
+    "description": "Bloom Planter in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 704,
+    "stock": 21,
+    "images": [
+      "/products/plant-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Slate",
+    "description": "Cloud Lounge Cushion in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 754,
+    "stock": 21,
+    "images": [
+      "/products/cushion-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Slate",
+    "description": "Glow Desk Lamp in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1604,
+    "stock": 21,
+    "images": [
+      "/products/lamp-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Slate",
+    "description": "Loom Table Clock in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1004,
+    "stock": 21,
+    "images": [
+      "/products/clock-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Slate",
+    "description": "Morning Ceramic Mug in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 504,
+    "stock": 21,
+    "images": [
+      "/products/mug-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Bloom Planter - Terracotta",
+    "description": "Bloom Planter in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 599,
+    "stock": 12,
+    "images": [
+      "/products/plant-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Cloud Lounge Cushion - Terracotta",
+    "description": "Cloud Lounge Cushion in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 649,
+    "stock": 12,
+    "images": [
+      "/products/cushion-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Glow Desk Lamp - Terracotta",
+    "description": "Glow Desk Lamp in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1499,
+    "stock": 12,
+    "images": [
+      "/products/lamp-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Loom Table Clock - Terracotta",
+    "description": "Loom Table Clock in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 899,
+    "stock": 12,
+    "images": [
+      "/products/clock-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Homeware",
+    "name": "Morning Ceramic Mug - Terracotta",
+    "description": "Morning Ceramic Mug in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 399,
+    "stock": 12,
+    "images": [
+      "/products/mug-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Amber",
+    "description": "Journey Neck Pillow in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 909,
+    "stock": 30,
+    "images": [
+      "/products/pillow-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Amber",
+    "description": "Nomad Travel Pouch in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 759,
+    "stock": 30,
+    "images": [
+      "/products/pouch-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Amber",
+    "description": "Roam Weekender Backpack in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2209,
+    "stock": 30,
+    "images": [
+      "/products/backpack-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Amber",
+    "description": "Trail Insulated Bottle in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1009,
+    "stock": 30,
+    "images": [
+      "/products/flask-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Amber",
+    "description": "Voyager Cabin Case in the amber colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3509,
+    "stock": 30,
+    "images": [
+      "/products/suitcase-amber.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Coral",
+    "description": "Journey Neck Pillow in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 839,
+    "stock": 24,
+    "images": [
+      "/products/pillow-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Coral",
+    "description": "Nomad Travel Pouch in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 689,
+    "stock": 24,
+    "images": [
+      "/products/pouch-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Coral",
+    "description": "Roam Weekender Backpack in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2139,
+    "stock": 24,
+    "images": [
+      "/products/backpack-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Coral",
+    "description": "Trail Insulated Bottle in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 939,
+    "stock": 24,
+    "images": [
+      "/products/flask-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Coral",
+    "description": "Voyager Cabin Case in the coral colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3439,
+    "stock": 24,
+    "images": [
+      "/products/suitcase-coral.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Ivory",
+    "description": "Journey Neck Pillow in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 874,
+    "stock": 27,
+    "images": [
+      "/products/pillow-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Ivory",
+    "description": "Nomad Travel Pouch in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 724,
+    "stock": 27,
+    "images": [
+      "/products/pouch-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Ivory",
+    "description": "Roam Weekender Backpack in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2174,
+    "stock": 27,
+    "images": [
+      "/products/backpack-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Ivory",
+    "description": "Trail Insulated Bottle in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 974,
+    "stock": 27,
+    "images": [
+      "/products/flask-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Ivory",
+    "description": "Voyager Cabin Case in the ivory colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3474,
+    "stock": 27,
+    "images": [
+      "/products/suitcase-ivory.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Lavender",
+    "description": "Journey Neck Pillow in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 769,
+    "stock": 18,
+    "images": [
+      "/products/pillow-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Lavender",
+    "description": "Nomad Travel Pouch in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 619,
+    "stock": 18,
+    "images": [
+      "/products/pouch-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Lavender",
+    "description": "Roam Weekender Backpack in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2069,
+    "stock": 18,
+    "images": [
+      "/products/backpack-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Lavender",
+    "description": "Trail Insulated Bottle in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 869,
+    "stock": 18,
+    "images": [
+      "/products/flask-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Lavender",
+    "description": "Voyager Cabin Case in the lavender colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3369,
+    "stock": 18,
+    "images": [
+      "/products/suitcase-lavender.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Olive",
+    "description": "Journey Neck Pillow in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 944,
+    "stock": 33,
+    "images": [
+      "/products/pillow-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Olive",
+    "description": "Nomad Travel Pouch in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 794,
+    "stock": 33,
+    "images": [
+      "/products/pouch-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Olive",
+    "description": "Roam Weekender Backpack in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2244,
+    "stock": 33,
+    "images": [
+      "/products/backpack-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Olive",
+    "description": "Trail Insulated Bottle in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1044,
+    "stock": 33,
+    "images": [
+      "/products/flask-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Olive",
+    "description": "Voyager Cabin Case in the olive colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3544,
+    "stock": 33,
+    "images": [
+      "/products/suitcase-olive.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Plum",
+    "description": "Journey Neck Pillow in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 979,
+    "stock": 36,
+    "images": [
+      "/products/pillow-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Plum",
+    "description": "Nomad Travel Pouch in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 829,
+    "stock": 36,
+    "images": [
+      "/products/pouch-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Plum",
+    "description": "Roam Weekender Backpack in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2279,
+    "stock": 36,
+    "images": [
+      "/products/backpack-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Plum",
+    "description": "Trail Insulated Bottle in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1079,
+    "stock": 36,
+    "images": [
+      "/products/flask-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Plum",
+    "description": "Voyager Cabin Case in the plum colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3579,
+    "stock": 36,
+    "images": [
+      "/products/suitcase-plum.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Rose",
+    "description": "Journey Neck Pillow in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1014,
+    "stock": 39,
+    "images": [
+      "/products/pillow-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Rose",
+    "description": "Nomad Travel Pouch in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 864,
+    "stock": 39,
+    "images": [
+      "/products/pouch-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Rose",
+    "description": "Roam Weekender Backpack in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2314,
+    "stock": 39,
+    "images": [
+      "/products/backpack-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Rose",
+    "description": "Trail Insulated Bottle in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1114,
+    "stock": 39,
+    "images": [
+      "/products/flask-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Rose",
+    "description": "Voyager Cabin Case in the rose colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3614,
+    "stock": 39,
+    "images": [
+      "/products/suitcase-rose.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Sand",
+    "description": "Journey Neck Pillow in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 734,
+    "stock": 15,
+    "images": [
+      "/products/pillow-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Sand",
+    "description": "Nomad Travel Pouch in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 584,
+    "stock": 15,
+    "images": [
+      "/products/pouch-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Sand",
+    "description": "Roam Weekender Backpack in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2034,
+    "stock": 15,
+    "images": [
+      "/products/backpack-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Sand",
+    "description": "Trail Insulated Bottle in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 834,
+    "stock": 15,
+    "images": [
+      "/products/flask-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Sand",
+    "description": "Voyager Cabin Case in the sand colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3334,
+    "stock": 15,
+    "images": [
+      "/products/suitcase-sand.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Slate",
+    "description": "Journey Neck Pillow in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 804,
+    "stock": 21,
+    "images": [
+      "/products/pillow-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Slate",
+    "description": "Nomad Travel Pouch in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 654,
+    "stock": 21,
+    "images": [
+      "/products/pouch-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Slate",
+    "description": "Roam Weekender Backpack in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 2104,
+    "stock": 21,
+    "images": [
+      "/products/backpack-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Slate",
+    "description": "Trail Insulated Bottle in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 904,
+    "stock": 21,
+    "images": [
+      "/products/flask-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Slate",
+    "description": "Voyager Cabin Case in the slate colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3404,
+    "stock": 21,
+    "images": [
+      "/products/suitcase-slate.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Journey Neck Pillow - Terracotta",
+    "description": "Journey Neck Pillow in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 699,
+    "stock": 12,
+    "images": [
+      "/products/pillow-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Nomad Travel Pouch - Terracotta",
+    "description": "Nomad Travel Pouch in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 549,
+    "stock": 12,
+    "images": [
+      "/products/pouch-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Roam Weekender Backpack - Terracotta",
+    "description": "Roam Weekender Backpack in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 1999,
+    "stock": 12,
+    "images": [
+      "/products/backpack-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Trail Insulated Bottle - Terracotta",
+    "description": "Trail Insulated Bottle in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 799,
+    "stock": 12,
+    "images": [
+      "/products/flask-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  },
+  {
+    "category": "Travel",
+    "name": "Voyager Cabin Case - Terracotta",
+    "description": "Voyager Cabin Case in the terracotta colour edition. A practical addition to your daily routine. Educational demo catalogue item.",
+    "price": 3299,
+    "stock": 12,
+    "images": [
+      "/products/suitcase-terracotta.svg"
+    ],
+    "variants": [
+      "Standard"
+    ],
+    "status": "Active"
+  }
+]
