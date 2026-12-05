@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://REPLACE-WITH-YOUR-RENDER-HOST.onrender.com/api/:path*"
+      "destination": "https://cartiva-backend-lsx8.onrender.com/api/:path*"
     },
     {
       "source": "/((?!api/|products/|assets/).*)",
