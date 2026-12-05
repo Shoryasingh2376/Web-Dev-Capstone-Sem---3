@@ -45,7 +45,15 @@ if (process.argv.includes('--setup')) {
     // Do not seed the old SVG products into a fresh database.
     console.log('Cartiva accounts ready. Starting the photo catalogue import next.');
     await mongoose.disconnect();
-} else startServer();
+ } else {
+    startServer();
+    if (process.env.RENDER && process.env.CARTIVA_IMPORT_PHOTOS === '1') {
+        const { spawn } = await import('node:child_process');
+        const child = spawn(process.execPath, ['update-product-photos.mjs'], { stdio: 'inherit' });
+        child.on('error', () => console.error('Photo migration failed to start'));
+        child.on('exit', code => console.log('Photo migration exited:', code));
+    }
+}
 
 function startServer() {
     const app = express();
