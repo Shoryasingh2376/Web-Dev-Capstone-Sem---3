@@ -4,6 +4,13 @@
   "installCommand": "npm install",
   "framework": "vite",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/:path*",
+      "destination": "https://REPLACE-WITH-YOUR-RENDER-HOST.onrender.com/api/:path*"
+    },
+    {
+      "source": "/((?!api/|products/|assets/).*)",
+      "destination": "/index.html"
+    }
   ]
 }

@@ -42,7 +42,10 @@ async function api(path, options = {}, retry = true) {
         headers,
         body: JSON.stringify(options.body)
     });
-    const data = await res.json().catch(() => ({ message: 'Unable to reach API' }));
+    if (!res.headers.get('content-type')?.includes('application/json')) {
+        throw new Error('Cartiva API is unavailable. Check the backend deployment and API routing.');
+    }
+    const data = await res.json();
     if (res.status === 401 && retry && !['/auth/login', '/auth/register', '/auth/refresh', '/auth/logout'].includes(path)) {
         try {
             refreshPromise ??= api('/auth/refresh', { method: 'POST' }, false).then(d => { setToken(d.token); return d; }).finally(() => { refreshPromise = null; });
@@ -166,7 +169,7 @@ function Home() {
         ['Homeware', 'lamp-terracotta.svg', 'Make it yours'], ['Travel', 'backpack-olive.svg', 'Ready to go'],
         ['Fitness', 'dumbbell-lavender.svg', 'Move more']
     ];
-    const categoryPhoto = name => data?.products.find(p => p.categoryId?.name === name && p.images[0]?.startsWith('/products/photos/'))?.images[0] || data?.products.find(p => p.categoryId?.name === name)?.images[0] || imgFallback;
+    const categoryPhoto = name => data?.products.find(p => p.categoryId?.name === name && p.images[0]?.startsWith('/products/photos/'))?.images[0] || data?.products.find(p => p.categoryId?.name === name)?.images[0] || '/products/' + (departments.find(d => d[0] === name)?.[1] || 'headphones-slate.svg');
     return <main className="wrap storefront">
         <section className="category-strip" aria-label="Shop by category">{departments.map(([name,img,description]) => <Link key={name} to={'/shop?categoryName=' + name}><span><ProductImage src={categoryPhoto(name)} alt=""/></span><strong>{name}</strong></Link>)}</section>
         <section className="cartiva-hero">
@@ -184,7 +187,7 @@ function Shop() {
     const [draft, setDraft] = useState(search);
     useEffect(() => setDraft(search), [search]);
     const cats = useLoad(() => api('/categories'));
-    const chosen = cat || cats.data?.find(c => c.name === catName)?._id || '';
+    const chosen = cat || (Array.isArray(cats.data) ? cats.data.find(c => c.name === catName)?._id : '') || '';
     const q = new URLSearchParams({ search, sort, page });
     if (chosen)
         q.set('category', chosen);
@@ -331,7 +334,7 @@ function Checkout() {
         </div><Summary items={cart}><div className="pay-summary"><span>Selected method</span><strong>{method}</strong></div><button className="btn pay-now" disabled={!selected || busy} onClick={place}>{busy ? 'Processing demo payment…' : 'Pay ' + money(total) + ' (demo)'} <ArrowRight size={19}/></button><Link className="textlink back-cart" to="/cart">← Return to cart</Link></Summary></div>}
     </main>;
 }
-function useOrderUpdates(reload, key = '') { useEffect(() => { const socket = io({ auth: cb => cb({ token }) }); socket.on('orderChanged', reload); return () => socket.disconnect(); }, [key]); }
+function useOrderUpdates(reload, key = '') { useEffect(() => { if (import.meta.env.PROD) { const timer = setInterval(reload, 30000); return () => clearInterval(timer); } const socket = io({ auth: cb => cb({ token }) }); socket.on('orderChanged', reload); return () => socket.disconnect(); }, [key, reload]); }
 function Orders() { const { data, loading, error, reload } = useLoad(() => api('/orders/mine')); useOrderUpdates(reload); return <main className="wrap"><Heading eyebrow="ORDER HISTORY" title="Your orders." subtitle="Follow your purchases from our store to your doorstep."/>{loading ? <Loading /> : error ? <ErrorBox message={error}/> : !data.length ? <Empty title="No orders yet"/> : <div className="stack">{data.map(o => <Link className="panel ordercard" key={o._id} to={'/orders/' + o._id}><div><span className="eyebrow">ORDER #{o._id.slice(-8).toUpperCase()}</span><h3>{new Date(o.createdAt).toLocaleDateString('en-IN', { dateStyle: 'medium' })}</h3><p className="muted">{o.itemsSnapshot.length} product lines · {money(o.total)}</p></div><span className={'status ' + o.orderStatus.toLowerCase()}>{o.orderStatus}</span><ArrowRight size={20}/></Link>)}</div>}</main>; }
 function OrderDetail() { const location = useLocation(); const { id } = useParams(), { user } = useStore(), { data: o, loading, error, reload } = useLoad(() => api('/orders/' + id), [id]); useOrderUpdates(reload, id); if (loading)
     return <Loading />; if (error)

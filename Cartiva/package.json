@@ -11,7 +11,10 @@
     "seed": "npm run setup",
     "build": "vite build",
     "setup": "node server/server.js --setup && node update-product-photos.mjs",
-    "photos": "node update-product-photos.mjs"
+    "photos": "node update-product-photos.mjs",
+    "prebuild": "node prepare-assets.mjs",
+    "predev": "node prepare-assets.mjs",
+    "seed:cloud": "node server/seed-cloud.js"
   },
   "dependencies": {
     "react": "^18.3.1",

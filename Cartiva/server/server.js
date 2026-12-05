@@ -13,19 +13,27 @@ import { connectDB, User, Category, Product } from './models.js';
 import router, { logger, errorHandler, verifyAccess } from './routes.js';
 import { storeEvents } from './controllers.js';
 
-// Create local configuration automatically, preserving existing settings.
-if (!existsSync('.env')) writeFileSync('.env', readFileSync('.env.example'));
-const env = readFileSync('.env', 'utf8');
-const secret = process.env.JWT_SECRET || dotenv.parse(env).JWT_SECRET;
-if (!secret || secret.length < 32 || /^(replace_with|PASTE_)/.test(secret)) {
-    process.env.JWT_SECRET = randomBytes(32).toString('hex');
-    writeFileSync('.env', env.replace(/^\s*JWT_SECRET\s*=.*$/gm, '') + '\nJWT_SECRET=' + process.env.JWT_SECRET + '\n');
+// In cloud hosting use dashboard environment variables; never write secrets to disk.
+if (process.env.NODE_ENV === 'production' || process.env.RENDER) {
+    dotenv.config();
+    if (!process.env.MONGO_URI || !process.env.CLIENT_URL || !process.env.JWT_SECRET || process.env.JWT_SECRET.length < 32 || /^(replace_with|PASTE_)/.test(process.env.JWT_SECRET)) {
+        throw new Error('Configure MONGO_URI, CLIENT_URL and a strong JWT_SECRET before starting production.');
+    }
+} else {
+    if (!existsSync('.env')) writeFileSync('.env', readFileSync('.env.example'));
+    const env = readFileSync('.env', 'utf8');
+    const secret = process.env.JWT_SECRET || dotenv.parse(env).JWT_SECRET;
+    if (!secret || secret.length < 32 || /^(replace_with|PASTE_)/.test(secret)) {
+        process.env.JWT_SECRET = randomBytes(32).toString('hex');
+        writeFileSync('.env', env.replace(/^\s*JWT_SECRET\s*=.*$/gm, '') + '\nJWT_SECRET=' + process.env.JWT_SECRET + '\n');
+    }
+    dotenv.config();
 }
-dotenv.config();
 
 if (/(?:\/atelier_shop|\/shopverse|\/marketmosaic_store)(?:[?/#]|$)/i.test(process.env.MONGO_URI || '')) throw new Error('Use a separate cartiva_store database.');
 await connectDB();
 if (process.argv.includes('--setup')) {
+    if (process.env.NODE_ENV === 'production' || process.env.RENDER) throw new Error('Local demo setup is disabled in production. Use the cloud seed script or import your database.');
     // Only create missing demo accounts and categories.
     for (const role of ['Admin', 'Customer']) {
         const email = role.toLowerCase() + '@cartiva.demo';
@@ -69,5 +77,5 @@ function startServer() {
         if (socket.user.role === 'Admin') socket.join('admins');
     });
     storeEvents.on('order', order => io.to('user:' + order.userId).to('admins').emit('orderChanged', { id: String(order._id) }));
-    server.listen(process.env.PORT || 5200, () => console.log('Cartiva API started'));
+    server.listen(process.env.PORT || 5200, '0.0.0.0', () => console.log('Cartiva API started'));
 }
